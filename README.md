@@ -1,1 +1,2 @@
-# syracuse
+## Syracuse
+Syracuse is a city in New York State whose history consists of mass industrialization - factories, workers, assembly lines. Likewise, a thread pool serves as a pool of workers ready to process tasks on an assembly line (where the phrase 'assembly line' isn't too far off).
